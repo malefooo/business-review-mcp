@@ -1,0 +1,4 @@
+interface:
+  display_name: "独立验收修订方案"
+  short_description: "核对修订方案是否符合封存条件，识别未修复问题与新增回归"
+  default_prompt: "用 $business-validate 完成独立验收修订方案，列出依据和限制。"

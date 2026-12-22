@@ -1,0 +1,9 @@
+[workspace]
+root = "/absolute/parent/of/git/repositories"
+state_dir = "/absolute/private/review-data"
+
+[model]
+provider = "openai-compatible"
+base_url = "https://api.openai.com/v1"
+model = "replace-with-your-model"
+api_key_env = "BRM_API_KEY"

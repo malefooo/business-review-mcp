@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发方案校验"
+  short_description: "双向对照需求、业务流程和开发方案，定位遗漏、错误及多余的修改点"
+  default_prompt: "用 $business-plan-review 核验当前方案与冻结的业务流程，给出阻断项和验收用例。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "独立矫正方案"
+  short_description: "基于盲审意见让新会话修订候选方案，保留正确行为并拒绝误报"
+  default_prompt: "用 $business-correct 完成独立矫正方案，列出依据和限制。"

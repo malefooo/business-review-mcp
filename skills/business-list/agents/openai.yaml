@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务评审任务列表"
+  short_description: "查询本机最近的业务评审任务、运行阶段、轮次和报告所在位置"
+  default_prompt: "用 $business-list 列出最近的业务评审任务和执行进度。"

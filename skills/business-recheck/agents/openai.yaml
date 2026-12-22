@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发方案复审"
+  short_description: "沿用冻结的业务视图，用新的独立会话复审修订方案并跟踪结论"
+  default_prompt: "用 $business-recheck 基于上次业务视图重新评审修订方案。"

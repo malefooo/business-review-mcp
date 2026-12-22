@@ -1,0 +1,26 @@
+[package]
+name = "business-review-mcp"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+rusqlite = { version="0.32", optional=true }
+libc = { version="0.2", optional=true }
+rmcp = { version = "=3.16.0", default-features = false, features = ["server","transport-io","macros"] }
+tokio = { version = "1", features = ["rt","time","process","io-util","macros"] }
+getrandom = "0.4"
+toml = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["json","rustls-tls"] }
+
+[features]
+default = ["codex"]
+codex = ["dep:libc","dep:rusqlite"]
+
+[profile.release]
+strip = true

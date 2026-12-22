@@ -1,0 +1,4 @@
+interface:
+  display_name: "评审报告核验"
+  short_description: "核验已有评审的源码证据、独立会话和报告一致性，区分核验与业务结论"
+  default_prompt: "用 $business-verify 核验指定评审报告，并解释其业务结论。"

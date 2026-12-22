@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务评测统计"
+  short_description: "按场景统计纠错率、准确率、矫正率、新增错误与净错误减少率"
+  default_prompt: "用 $business-metrics 完成业务评测统计，列出依据和限制。"

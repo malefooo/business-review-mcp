@@ -1,0 +1,16 @@
+[build-system]
+requires = ["maturin>=1.10,<2"]
+build-backend = "maturin"
+
+[project]
+name = "business-review-mcp"
+dynamic = ["version"]
+description = "Source-grounded business workflow and plan reviews for MCP clients"
+requires-python = ">=3.10"
+readme = "PACKAGE.md"
+
+[tool.maturin]
+bindings = "bin"
+no-default-features = true
+strip = true
+locked = true

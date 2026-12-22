@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务纠错评测"
+  short_description: "在预先标注的方案上独立评审并计算缺陷召回率、准确率及漏检率"
+  default_prompt: "用 $business-evaluate 完成业务纠错评测，列出依据和限制。"

@@ -4,6 +4,8 @@ build-backend = "maturin"
 
 [project]
 name = "business-review-mcp"
+license = "MIT"
+license-files = ["LICENSE"]
 dynamic = ["version"]
 description = "Source-grounded business workflow and plan reviews for MCP clients"
 requires-python = ">=3.10"

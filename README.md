@@ -39,7 +39,7 @@ python3 -m pip install --no-index target/wheels/*.whl
 python3 tests/api_smoke.py "$(command -v business-review-mcp)"
 ```
 
-以上为 Linux 示例。发布工作流在 Linux、macOS、Windows 构建并通过回环模拟服务验证安装包。只构建二进制 Wheel。配置 PyPI 的可信发布者时填写仓库、工作流文件 wheels.yml 和环境 pypi。手动触发工作流只构建，推送匹配版本的 v 标签才触发上传。发布前检查访问权限、包内容和平台测试，禁止把 .runs 或本地配置放进发布包。
+以上为 Linux 示例。发布工作流在 Linux、macOS、Windows 构建并通过回环模拟服务验证安装包。只构建二进制 Wheel。配置 PyPI 的可信发布者时填写仓库、工作流文件 wheels.yml 和环境 pypi。手动触发工作流只构建。仓库管理员从 main 的提交创建 v主版本.次版本.修订号 标签。五个平台全部通过并核对版本后，由 malefooo 在 GitHub 的 pypi 环境审核批准上传。已发布标签禁止移动或删除。发布前检查访问权限、包内容和平台测试，禁止把 .runs 或本地配置放进发布包。
 
 ## Linux Codex 兼容版
 
@@ -202,3 +202,7 @@ sequenceDiagram
 本机检查发现关闭 `shell_tool` 后，`unified_exec` 仍显示开启，预览仍含 `functions.exec` 和 `collaboration` 等入口。这些名称不能证明命令、兄弟会话或记忆实际可读。独立材料服务的权限也不能代表登录进程的全部权限。下一步需在受信任的客户端请求组装处对每次实际发送的输入来源和工具清单进行独立核验，并关联会话、轮次、请求和工具回执。不能将同配置预览直接升级为真实请求证明。
 
 live 仅用于虚构材料。业务模式不能自动批准真实业务方案。SQLite 触发器及摘要链不能抵御同时控制数据库与导出文件的管理员。业务模式的会话回执见上文，阶段 0 的 SQLite 校验仅覆盖 live。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
